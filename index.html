@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Recipe Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🍳 AI Recipe Generator</h1>
+        <p>Discover delicious recipes with the ingredients you have!</p>
+    </header>
+
+    <main>
+        <section class="recipe-box">
+            <h2>What ingredients do you have?</h2>
+
+            <textarea id="ingredients"
+                placeholder="Example: Rice, Tomato, Onion, Potato"></textarea>
+
+            <button id="generateBtn" onclick="generateRecipe()">
+                Generate Recipe
+            </button>
+
+            <div id="result">
+                Your AI-generated recipe will appear here.
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
